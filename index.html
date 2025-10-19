@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="fashion, clothing, shopping, zayma, trendy, affordable">
+    <title>welcome to zyma</title>
+    <link rel="stylesheet" href="sty.css" >
+    <script src="pro.js"></script>
+    <style>
+        body {
+            background: linear-gradient(120deg, #f8fafc 0%, #e0eafc 100%);
+        }
+        .img {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 18px;
+            margin: 30px auto;
+            padding: 30px 10px;
+            background-color: #fff;
+            border-radius: 14px;
+            border: 3px solid #3a7bd5;
+            max-width: 1300px;
+            box-shadow: 0 2px 16px #3a7bd533;
+        }
+        .img a {
+            display: block;
+            width: 180px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border-radius: 10px;
+            overflow: hidden;
+            background: #e0eafc;
+            box-shadow: 0 1px 6px #3a7bd522;
+        }
+        .img a:hover {
+            transform: scale(1.07) rotate(-2deg);
+            box-shadow: 0 4px 16px #3a7bd5;
+        }
+        .img img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+            background: #e0eafc;
+        }
+        .social {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 1em;
+        }
+        .icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            box-shadow: 0 2px 8px #3a7bd5;
+            background: #fff;
+            transition: transform 0.2s, box-shadow 0.2s;
+            padding: 4px;
+        }
+        .icon:hover {
+            transform: scale(1.13) rotate(-6deg);
+            box-shadow: 0 4px 16px #3a7bd5;
+            background: #e0eafc;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="head">zyma</h1>
+    <ul class="link" id="mainLinks">
+        <li><a href="clothis.html">solar systems</a></li>
+        <li><a href="shoes.html">furnishing</a></li>
+        <li><a href="furnishing.html">clothes</a></li>
+        <li><a href="technology.html">technology</a></li>
+        <li><a href="#" id="viewToggle" aria-haspopup="true" aria-expanded="false">view</a></li>
+    </ul>
+    <!-- navigation dropdown that appears when clicking view -->
+    <nav class="nav-dropdown" id="navDropdown" hidden aria-label="page links">
+        <ul>
+            <li><a href="clothis.html">Clothes</a></li>
+            <li><a href="shoes.html">Shoes</a></li>
+            <li><a href="furnishing.html">Furnishing</a></li>
+            <li><a href="technology.html">Technology</a></li>
+            <li><a href="pro.html">Gallery</a></li>
+        </ul>
+    </nav>
+    <div class="login">
+        <ul>
+            <li> <a href="login.html">login</a></li>
+        </ul>
+    </div>
+    <p>welcome to shopping zyma</p>
+    <section class="img">
+        <!-- صور من uu: عند الضغط ينتقل المستخدم إلى shoes.html -->
+        <a href="shoes.html"><img src="uu/1.jpg" alt="Shoe 1"></a>
+        <a href="shoes.html"><img src="uu/2.jpg" alt="Shoe 2"></a>
+        <a href="shoes.html"><img src="uu/3.jpg" alt="Shoe 3"></a>
+        <a href="shoes.html"><img src="uu/4.jpg" alt="Shoe 4"></a>
+        <a href="shoes.html"><img src="uu/5.jpg" alt="Shoe 5"></a>
+        <a href="shoes.html"><img src="uu/6.jpg" alt="Shoe 6"></a>
+        <a href="shoes.html"><img src="uu/7.jpg" alt="Shoe 7"></a>
+        <a href="shoes.html"><img src="uu/8.jpg" alt="Shoe 8"></a>
+        <a href="shoes.html"><img src="uu/9.jpg" alt="Shoe 9"></a>
+        <a href="shoes.html"><img src="uu/10.jpg" alt="Shoe 10"></a>
+        <!-- صور من tec: عند الضغط ينتقل المستخدم إلى technology.html -->
+        <a href="technology.html"><img src="tec/1 (2).jpg" alt="Tech 1"></a>
+        <a href="technology.html"><img src="tec/2 (2).jpg" alt="Tech 2"></a>
+        <a href="technology.html"><img src="tec/10 (2).jpg" alt="Tech 3"></a>
+        <a href="technology.html"><img src="tec/11 (2).jpg" alt="Tech 4"></a>
+        <a href="technology.html"><img src="tec/12 (2).jpg" alt="Tech 5"></a>
+        <a href="technology.html"><img src="tec/13.jpg" alt="Tech 6"></a>
+        <a href="technology.html"><img src="tec/14.jpg" alt="Tech 7"></a>
+        <a href="technology.html"><img src="tec/15.jpg" alt="Tech 8"></a>
+        <a href="technology.html"><img src="tec/16.jpg" alt="Tech 9"></a>
+        <a href="technology.html"><img src="tec/17.jpg" alt="Tech 10"></a>
+        <div style="width:100%;text-align:right;font-weight:bold;color:#3a7bd5;margin:18px 0 8px 0;">أثاث منزلي فاخر</div>
+        <a href="clothis.html"><img src="photofurn/1.jpg" alt="Furniture 1"></a>
+        <a href="clothis.html"><img src="photofurn/3 (2).jpg" alt="Furniture 2"></a>
+        <a href="clothis.html"><img src="photofurn/4.jpg" alt="Furniture 3"></a>
+        <a href="clothis.html"><img src="photofurn/5.jpg" alt="Furniture 4"></a>
+        <a href="clothis.html"><img src="photofurn/6.jpg" alt="Furniture 5"></a>
+        <a href="clothis.html"><img src="photofurn/7.jpg" alt="Furniture 6"></a>
+        <a href="clothis.html"><img src="photofurn/8.jpg" alt="Furniture 7"></a>
+        <a href="clothis.html"><img src="photofurn/9.jpg" alt="Furniture 8"></a>
+        <a href="clothis.html"><img src="photofurn/10.jpg" alt="Furniture 9"></a>
+        <a href="clothis.html"><img src="photofurn/11.jpg" alt="Furniture 10"></a>
+    </section>
+    <div style="text-align:center; margin: 40px 0 20px 0;">
+        <h2 style="color:#3a7bd5; font-size:2em; margin-bottom:10px;">عروض وتخفيضات حصرية لدى zyma</h2>
+        <p style="font-size:1.2em; color:#444; max-width:650px; margin:auto;">استمتع بأفضل العروض على أحدث الأحذية، التقنيات، والأثاث المنزلي الفاخر. خصومات تصل حتى <span style="color:#e53935;font-weight:bold;">50%</span> لفترة محدودة! تسوق الآن وكن أول من يحصل على المنتجات الجديدة.</p>
+        <div style="margin: 20px 0;">
+            <a href="shoes.html" style="background:#3a7bd5; color:#fff; padding:12px 32px; border-radius:8px; font-size:1.1em; text-decoration:none; margin:0 10px; transition:background 0.2s;">اثاث</a>
+            <a href="technology.html" style="background:#e0eafc; color:#3a7bd5; padding:12px 32px; border-radius:8px; font-size:1.1em; text-decoration:none; margin:0 10px; border:1px solid #3a7bd5; transition:background 0.2s;">تسوق التقنية</a>
+            <a href="clothis.html" style="background:#3a7bd5; color:#fff; padding:12px 32px; border-radius:8px; font-size:1.1em; text-decoration:none; margin:0 10px; transition:background 0.2s;">تسوق الملابس والأثاث</a>
+        </div>
+    </div>
+    <footer>
+        <div class="social">
+            <a href="https://wa.me/772006156" target="_blank" title="WhatsApp"><img src="ايقونات التواصل الاجتماعي/تويتر.png" alt="WhatsApp" class="icon"></a>
+            <a href="mailto:772006156@gmail.com" title="Email"><img src="ايقونات التواصل الاجتماعي/وتس.png" alt="Gmail" class="icon"></a>
+            <a href="https://t.me/772006156" target="_blank" title="Telegram"><img src="ايقونات التواصل الاجتماعي/انستقرام.png" alt="Telegram" class="icon"></a>
+        </div>
+        <p>&copy; 2025 zyma. جميع الحقوق محفوظة.</p>
+    </footer>
+</body>
+</html>

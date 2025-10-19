@@ -1,0 +1,139 @@
+*{
+margin:0px ;
+padding: 0px;
+}
+
+body{
+background: linear-gradient(to right bottom, #6a11cb, #2575fc);
+font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+color: #111;
+line-height: 1.45;
+box-sizing: border-box;
+}
+
+.head {
+	color: rgb(250, 254, 255);
+	text-align: center;
+    padding: 7px 0px ;
+    background-color: #333;
+}
+.lo{
+background-color: #edf3f4;
+margin: 1rem;
+padding: 1rem;
+border-radius: 10px;
+max-width: calc(100% - 2rem);
+}
+.se{
+background-color: #edf3f4;
+margin: 1rem;
+padding: 1rem;
+border-radius: 10px;
+max-width: calc(100% - 2rem);
+}
+.nav {
+	display: flex;
+	justify-content: flex-end;
+	gap: 18px;
+	margin: 12px 8px;
+	border-radius: 7px;
+	border: 1px solid rgba(0,0,0,0.08);
+	text-align: right;
+	width: auto;
+	margin-left: auto;
+
+}
+.nav a {
+	text-decoration: none;
+	color: #ffffff;
+	font-size: 1rem;
+	padding: 8px 14px;
+	border-radius: 6px;
+	transition: background 0.2s, color 0.2s, transform 0.12s;
+}
+.nav a:hover {
+	background: #ff9d00;
+	color: #000000;
+	transform: translateY(-2px);
+}
+
+.photo {
+	display: flex;
+	flex-wrap: wrap;
+	background-color: #333;
+	border-radius: 10px;
+	overflow: hidden;
+	border: 1px solid #edf3f4;
+	gap: 12px;
+	justify-content: center;
+	padding: 12px;
+	margin: 3rem 1rem;
+	align-items: stretch;
+	/* Make the photo container adapt to smaller screens */
+}
+.photo a {
+    flex: 1 1 240px; /* grow, shrink, base width */
+    max-width: 320px;
+    min-width: 180px;
+    display: block;
+}
+.photo a img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: block;
+}
+.photo a img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.24);
+}
+.buy {
+	text-align: center;
+	margin: 20px 0;
+}
+.buy a {
+	background-color: #fffefe;
+	color: #000000;
+	border: none;
+	padding: 12px 24px;
+	border-radius: 5px;
+	cursor: pointer;
+	transition: background 0.2s, transform 0.12s;
+	text-decoration: none;
+}
+.buy button:hover {
+	color: #000;
+	background-color: rgb(255, 157, 0);
+    color: #000;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .nav { justify-content: center; gap: 12px; }
+  .nav a { padding: 8px 10px; font-size: 0.95rem; }
+  .photo a img { height: 200px; }
+  .photo { margin: 2.2rem 0.6rem; }
+}
+
+@media (max-width: 640px) {
+  .head { font-size: 1.2rem; padding: 10px 0; }
+  .nav { flex-direction: column; align-items: center; gap: 8px; margin: 8px; }
+  .nav a { width: 100%; max-width: 360px; text-align: center; background: rgba(255,255,255,0.06); }
+  .lo, .se { margin: 0.6rem; padding: 0.9rem; }
+  .photo { padding: 8px; gap: 10px; }
+  .photo a { flex: 1 1 46%; max-width: 46%; }
+  .photo a img { height: 160px; }
+  .buy { margin: 1rem 0; }
+}
+
+@media (max-width: 420px) {
+  .photo a { flex-basis: 100%; max-width: 100%; }
+  .photo a img { height: auto; aspect-ratio: 4/3; }
+  .nav { gap: 6px; }
+}
+
+/* Utility: ensure images don't overflow */
+img { max-width: 100%; height: auto; display: block; }

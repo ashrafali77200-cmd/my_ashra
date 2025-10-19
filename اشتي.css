@@ -1,0 +1,127 @@
+*{
+margin:0px ;
+padding: 0px;
+}
+
+body{
+background:linear-gradient(to right bottom , purple,blue);
+}
+
+.title {
+	color: rgb(250, 254, 255);
+	text-align: center;
+	padding: 18px 0px ;
+	background-color: #333;
+	font-size: 2.5em;
+	letter-spacing: 2px;
+	border-radius: 0 0 18px 18px;
+}
+
+.lo, .se{
+background-color: #edf3f4;
+margin: 14px auto;
+padding: 20px;
+border-radius: 10px ;
+width: fit-content;
+max-width: 700px;
+box-shadow: 0 2px 12px rgba(44, 62, 80, 0.08);
+font-size: 1.1rem;
+line-height: 1.7;
+}
+
+.form ul {
+	display: flex;
+	justify-content: center;
+	gap: 30px;
+	list-style: none;
+	padding: 0;
+	margin: 30px 0 20px 0;
+}
+
+.form ul li a {
+	text-decoration: none;
+	color: #edf3f4;
+	background: #333;
+	padding: 10px 22px;
+	border-radius: 25px;
+	transition: background 0.3s, color 0.3s;
+	font-size: 1.1rem;
+}
+
+.form ul li a:hover {
+	background: rgb(255, 157, 0);
+	color: #000000;
+}
+
+.photo {
+	display: flex;
+	flex-wrap: wrap;
+	background-color: #333;
+	border-radius: 10px ;
+	overflow: hidden;
+	border: #edf3f4 solid 1px;
+	gap: 18px;
+	justify-content: center;
+	padding: 6px;
+	margin: 40px auto 0 auto;
+	max-width: 900px;
+}
+
+.photo a img {
+	width: 140px;
+	height: 120px;
+	object-fit: cover;
+	border-radius: 10px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+	transition: transform 0.2s, box-shadow 0.2s;
+	border: 2px solid #e0e0e0;
+	background: #fafafa;
+}
+.photo a img:hover {
+	transform: scale(1.07) rotate(-2deg);
+	box-shadow: 0 6px 18px rgba(44, 62, 80, 0.18);
+	border-color: #ffd700;
+}
+
+.buy {
+	text-align: center;
+	margin: 40px 0 30px 0;
+}
+.buy a, .buy button {
+	background-color: #fffefe;
+	color: #000000;
+	border: none;
+	padding: 12px 24px;
+	border-radius: 30px;
+	cursor: pointer;
+	transition: background 0.2s, color 0.2s;
+	text-decoration: none;
+	font-size: 1.1em;
+	font-weight: bold;
+	box-shadow: 0 2px 8px rgba(44, 62, 80, 0.10);
+}
+.buy button:hover, .buy a:hover {
+	background: rgb(255, 157, 0);
+	color: #000;
+}
+
+@media (max-width: 700px) {
+	.form ul {
+		flex-direction: column;
+		gap: 12px;
+	}
+	.lo, .se {
+		padding: 18px 8px;
+	}
+	.photo {
+		gap: 10px;
+	}
+	.photo a img {
+		width: 100px;
+		height: 80px;
+	}
+	.buy button, .buy a {
+		padding: 10px 18px;
+		font-size: 1rem;
+	}
+}
